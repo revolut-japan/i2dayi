@@ -1,0 +1,20 @@
+
+# NAME: Riot Games
+# UPDATED: 2026-12-08
+# TYPE: Classical
+
+payload:
+  - DOMAIN-SUFFIX,riotgames.com
+  - DOMAIN-SUFFIX,riotgames.net
+  - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,leagueoflegends.com
+  - DOMAIN-SUFFIX,leagueoflegends.net
+  - DOMAIN-SUFFIX,playvalorant.com
+  - DOMAIN-SUFFIX,playruneterra.com
+  - DOMAIN-SUFFIX,teamfighttactics.com
+  - DOMAIN-SUFFIX,play2xko.com
+  - DOMAIN-SUFFIX,lolesports.com
+  - DOMAIN-SUFFIX,valorantesports.com
+  - DOMAIN-SUFFIX,riotforgegames.com
+  - DOMAIN-SUFFIX,rgpub.io
+  - DOMAIN-SUFFIX,pvp.net
