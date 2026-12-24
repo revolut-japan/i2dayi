@@ -1,8 +1,8 @@
 # i2dayi · Surge 分流规则
 
-Surge 规则集（RULE-SET），按服务拆分，每家银行、支付或 App 一个文件。目前有 **104** 个，覆盖日本、韩国、港澳台、东南亚、英国、德国和美国。
+Surge 规则集（RULE-SET），按服务拆分，每家银行、支付或 App 一个文件。目前有 **105** 个，覆盖日本、韩国、港澳台、东南亚、欧洲和美国。
 
-> **English:** A collection of 104 per-service [Surge](https://nssurge.com/) rule sets for banks, e-wallets, credit bureaus, carriers and everyday apps across Asia, the UK, Germany and the US. Each file lists the domains used by one service, so its traffic can be sent through the region you choose. Add a file with `RULE-SET,<raw URL>,<policy>`.
+> **English:** A collection of 105 per-service [Surge](https://nssurge.com/) rule sets for banks, e-wallets, credit bureaus, carriers and everyday apps across Asia, Europe and the US. Each file lists the domains used by one service, so its traffic can be sent through the region you choose. Add a file with `RULE-SET,<raw URL>,<policy>`.
 
 ## 使用方法
 
@@ -46,6 +46,7 @@ RULE-SET,https://raw.githubusercontent.com/revolut-japan/i2dayi/main/Chase.conf,
 | 🇵🇭 菲律宾 Philippines | 6 | [GCash](GCash.conf) · [Maya](Maya.conf) · [Security Bank](SecurityBank.conf) · [RCBC](RCBC.conf) · [CIMB Bank PH](CIMBPH.conf) · [BPI](BPI.conf) |
 | 🇮🇩 印尼 Indonesia | 4 | [Bank Jago](Jago.conf) · [DANA](DANA.conf) · [GoPay / Gojek](GoPay.conf) · [myBCA](myBCA.conf) |
 | 🇬🇧 英国 United Kingdom | 24 | [Lloyds Bank](Lloyds.conf) · [Halifax](Halifax.conf) · [Bank of Scotland](BankOfScotland.conf) · [Barclays](Barclays.conf) · [Santander](Santander.conf) · [TSB](TSB.conf) · [Nationwide](Nationwide.conf) · [The Co-operative Bank](CoOperativeBank.conf) · [Monzo](Monzo.conf) · [Zopa](Zopa.conf) · [Revolut](Revolut.conf) · [Wise](Wise.conf) · [iFAST Global Bank](iFastGB.conf) · [LemFi](LemFi.conf) · [Yonder](Yonder.conf) · [Zable](Zable.conf) · [Aqua](Aqua.conf) · [Marbles](Marbles.conf) · [ClearScore](ClearScore.conf) · [TotallyMoney](TotallyMoney.conf) · [MoneySuperMarket](MoneySuperMarket.conf) · [Credit Karma UK](CreditKarmaUK.conf) · [Equifax UK](EquifaxUK.conf) · [Experian UK](ExperianUK.conf) |
+| 🇸🇪 瑞典 Sweden | 1 | [Klarna / Sofort](Klarna.conf) |
 | 🇩🇪 德国 Germany | 2 | [N26](N26.conf) · [BBVA Germany](BBVA-DE.conf) |
 | 🇺🇸 美国 United States | 16 | [Chase](Chase.conf) · [Bank of America](BankOfAmerica.conf) · [Wells Fargo](WellsFargo.conf) · [Citi](Citi.conf) · [Capital One](CapitalOne.conf) · [American Express](Amex.conf) · [SoFi](SoFi.conf) · [Chime](Chime.conf) · [Varo](Varo.conf) · [Venmo](Venmo.conf) · [OnePay](OnePay.conf) · [Credit Karma US](CreditKarmaUS.conf) · [Equifax US](EquifaxUS.conf) · [Experian US](ExperianUS.conf) · [TransUnion US](TransUnionUS.conf) · [Meta AI / Muse](Muse.conf) |
 
